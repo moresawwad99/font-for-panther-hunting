@@ -1,1 +1,1 @@
-# font-for-panther-hunting
+# panther-hunting
